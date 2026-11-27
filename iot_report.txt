@@ -1,0 +1,8 @@
+Total number of readings: 25000
+Coverage period: (2026-01-01T00:00:00.000000000 --> 2026-03-28T19:15:00.000000000)
+Maximum temperature recorded: 149.9493114482652 on 2026-02-27T23:00:00.000000000
+Most problematic machine: TURBINE-01
+RECOMMENDATIONS:
+1. Monitor TURBINE-01, the most problematic machine.
+2. Replace faulty pressure sensors.
+3. Set up an automatic alert when T > 80.
