@@ -1,5 +1,8 @@
 # IoT Industrial Sensor Analysis
 
+Google Drive link:
+https://drive.google.com/drive/folders/1EU_UZvlZbaPITzUh67qB-5H1NmBdK8Iw?usp=sharing
+
 ## Description
 Complete analysis of industrial IoT sensor data from 3 machines
 (TURBINE-01, COMPRESSOR-02, PUMP-03) using Python, Numpy, Pandas and Matplotlib.
